@@ -118,7 +118,7 @@ O projeto demonstra como instruções bem definidas podem transformar uma ideia 
 
 **Planner principal no Notion:**
 
-https://app.notion.com/p/42904bd148368183ad9dde5427392f75
+https://versed-tree-7b4.notion.site/Anime-Hub-Planner-de-Comunidade-42904bd148368183ad9dde5427392f75?pvs=73
 
 **Página de demonstração dos testes:**
 
