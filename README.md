@@ -131,3 +131,33 @@ https://github.com/Arthurmilhazes/anime-hub-assistente
 ---
 
 *Projeto desenvolvido como demonstração prática de planejamento com inteligência artificial e Notion, utilizando o Anime Hub como estudo de caso.*
+
+## Evidências dos testes
+
+A seguir estão os registros visuais da execução e validação das cinco habilidades do assistente no Notion.
+
+### Visão geral do projeto
+![Visão geral](visaogeral.png)
+
+### Testes das cinco habilidades
+
+**Habilidade 1 — Esclarecer e registrar objetivo**
+
+![Habilidade 1](habilidade%201.png)
+
+**Habilidade 2 — Transformar objetivo em plano de ação**
+
+![Habilidade 2](habilidade2.png)
+
+**Habilidade 3 — Adaptar plano à rotina**
+
+![Habilidade 3](habilidade3.png)
+
+**Habilidade 4 — Antecipar obstáculos e definir alternativas**
+
+![Habilidade 4](habilidade4.png)
+
+**Habilidade 5 — Revisar progresso e aprender**
+
+![Habilidade 5](habilidade5.png)
+
